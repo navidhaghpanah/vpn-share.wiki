@@ -2,24 +2,30 @@
 
 # راهنمای فارسی VPN Share
 
-نسخه راهنما: **0.5.0-preview.3**
+این راهنما برای **نسخه 0.5.0-preview.3** نوشته شده است. هدف برنامه، اشتراک اینترنت یک VPN فعال با دستگاه‌های دیگر از طریق وای‌فای یا Ethernet است. دستگاه مهمان نیازی به نصب VPN یا تنظیم پروکسی ندارد.
 
-این برنامه اینترنت VPN فعال کامپیوتر را از طریق وای‌فای یا Ethernet با دستگاه‌های دیگر به اشتراک می‌گذارد. دستگاه مهمان به نصب VPN یا تنظیم پروکسی نیاز ندارد.
+## از کجا شروع کنم؟
 
-## راهنماها
+| موضوع | راهنما |
+| --- | --- |
+| اجرای فایل پرتابل، دسترسی Administrator و درایور | [نصب در Windows](Installation-Windows) |
+| نصب بسته DEB و اجرای GTK | [نصب در Ubuntu / Debian](Installation-Linux) |
+| ورودی USB، چند کارت شبکه و انتخاب خروجی | [اشتراک و کارت‌های شبکه](Sharing-and-Adapters) |
+| خطای شروع، اتصال بدون اینترنت و بازیابی شبکه | [رفع مشکل](Troubleshooting) |
+| تست‌های موفق و موارد هنوز تأییدنشده | [امنیت و وضعیت تست](Security-and-Testing) |
+| پرسش‌های رایج | [سؤال‌های متداول](FAQ) |
+| ساخت برنامه و اجرای تست‌ها از سورس | [راهنمای توسعه](Development) |
 
-- [نصب در Windows](Installation-Windows)
-- [نصب در Ubuntu / Debian](Installation-Linux)
-- [اشتراک و انتخاب کارت شبکه](Sharing-and-Adapters)
-- [رفع مشکل و بازیابی شبکه](Troubleshooting)
-- [امنیت و وضعیت واقعی تست‌ها](Security-and-Testing)
-- [سؤال‌های متداول](FAQ)
-- [ساخت از سورس](Development)
+## مسیر اتصال
 
-[دانلود نسخه‌ها](https://github.com/navidhaghpanah/vpn-share/releases) · [مخزن پروژه](https://github.com/navidhaghpanah/vpn-share)
+اینترنت ورودی کامپیوتر ← VPN فعال روی کامپیوتر ← VPN Share ← وای‌فای یا Ethernet خروجی ← دستگاه مهمان
 
-نسخه فعلی پیش‌نمایش است. تست کامل نشت DNS/IPv6، قطع و اتصال مجدد و بازیابی روی سخت‌افزار هنوز تأیید نشده است.
+ابتدا [آخرین پیش‌نمایش](https://github.com/navidhaghpanah/vpn-share/releases/tag/v0.5.0-preview.3) را دانلود کنید. Windows 10 نسخه 2004 به بعد و Windows 11 x64 هدف برنامه‌اند؛ تست سخت‌افزاری گزارش‌شده روی Windows 11 بوده است. Linux برای Ubuntu / Debian بسته‌بندی شده، ولی هات‌اسپات واقعی آن هنوز تست نشده است.
 
-**NH / Navid Haghbayan** · [sirgsm.ir](https://sirgsm.ir)
+## درباره این مستندات
+
+متن قابل‌ویرایش راهنما در پوشه `wiki/` مخزن نگهداری می‌شود. پس از ایجاد اولین صفحه GitHub Wiki، workflow مستندات همین فایل‌ها را به Wiki منتقل می‌کند. اگر بخش Wiki هنوز خالی است، نسخه داخل مخزن از همین حالا قابل استفاده است.
+
+توسعه‌دهنده: **NH / Navid Haghbayan** · [sirgsm.ir](https://sirgsm.ir) · [Telegram](https://t.me/nhaghbayan)
 
 </div>
